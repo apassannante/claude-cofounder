@@ -1,4 +1,5 @@
 # claude-cofounder: Claude Code as the co-founder of a solo founder
+n![claude-cofounder](docs/cover.png)
 
 I work alone. For months, Claude Code has been my technical and strategic co-founder: it writes code, but above all it **remembers, pushes back, and stops before doing something stupid**.
 
